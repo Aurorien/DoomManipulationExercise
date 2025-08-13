@@ -1,5 +1,6 @@
 import { correctHTML } from "./correct";
 import { part1 } from "./part1";
+import { part2 } from "./part2";
 import { wrongHTML } from "./wrong";
 
 addStylesheet("./src/correct.css", "correct");
@@ -37,12 +38,12 @@ wrongLink.addEventListener("click", () => {
   app.replaceChild(wrongHTML, correctHTML);
 
   // Uncomment this function invocation below
-  // part2();
+  part2();
 });
 
 // ######### Hoisted functions below ##########
 
-function addStylesheet(href: string, id: string) {
+export function addStylesheet(href: string, id: string) {
   const link = document.createElement("link");
   link.rel = "stylesheet";
   link.href = href;
@@ -50,7 +51,7 @@ function addStylesheet(href: string, id: string) {
   document.head.appendChild(link);
 }
 
-function removeStylesheet(id: string) {
+export function removeStylesheet(id: string) {
   const existing = document.getElementById(id);
   if (existing && existing.tagName === "LINK") {
     document.head.removeChild(existing);
