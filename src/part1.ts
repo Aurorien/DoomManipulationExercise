@@ -9,7 +9,7 @@ interface Instruction {
   text: string | null;
 }
 
-export function part1() {
+export function part1(): void {
   const name = document.querySelector<HTMLHeadingElement>("#recipe-name");
   console.log("1. Name of the recipe: ", name?.textContent);
   console.log("2. HTML tag: ", name?.tagName);
