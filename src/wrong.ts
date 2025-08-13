@@ -1,8 +1,8 @@
-import applePie from './assets/apple-pie.jpg';
+import applePie from "./assets/apple-pie.jpg";
 
-export const wrongHTML = document.createElement('main');
+export const wrongHTML = document.createElement("main");
 
-wrongHTML.id = 'wrong-page';
+wrongHTML.id = "wrong-page";
 
 wrongHTML.innerHTML = /*html*/ `
   <section class="introduction">
